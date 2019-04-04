@@ -3,10 +3,10 @@ Game Name: Battleship
 
 Team member: Neil Dedhia, Alex Haider
 
-Overview screens and flow
+## Overview screens and flow
 Battleship (also Battleships or Sea Battle) is a guessing game for two players. It is known worldwide as a pencil and paper game which dates from World War I. It was published by various companies as a pad-and-pencil game in the 1930s, and was released as a plastic board game by Milton Bradley in 1967.
 
-Gameplay:
+## Gameplay:
 You get a map of the sea (divided into rows and columns) where you have to place your ships. Similarly your opponent will also get a map of the sea where he/she will place his/her ships.
 
 Once the ships are placed, you will be asked if you want to start the match.
