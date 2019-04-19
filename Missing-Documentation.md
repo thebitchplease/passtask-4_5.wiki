@@ -5,16 +5,14 @@
         SwinGame.DrawBitmap(_Background, 0, 0)
         SwinGame.RefreshScreen()
         SwinGame.ProcessEvents()
-
         _Animation = SwinGame.LoadBitmap(SwinGame.PathToResource("SwinGameAni.jpg", ResourceKind.BitmapResource))
         _LoadingFont = SwinGame.LoadFont(SwinGame.PathToResource("arial.ttf", ResourceKind.FontResource), 12)
         _StartSound = Audio.LoadSoundEffect(SwinGame.PathToResource("SwinGameStart.ogg", ResourceKind.SoundResource))
-
 		_LoaderFull = SwinGame.LoadBitmap(SwinGame.PathToResource("loader_full.png", ResourceKind.BitmapResource))
 		_LoaderEmpty = SwinGame.LoadBitmap(SwinGame.PathToResource("loader_empty.png", ResourceKind.BitmapResource))
-
         PlaySwinGameIntro()
     End Sub`
+
 `Private Sub PlaySwinGameIntro()
         Const ANI_X As Integer = 143, ANI_Y As Integer = 134, ANI_W As Integer = 546, ANI_H As Integer = 327, ANI_V_CELL_COUNT As Integer = 6, ANI_CELL_COUNT As Integer = 11
 
@@ -32,9 +30,9 @@
 
         SwinGame.Delay(1500)
 
-    End Sub
-`
-` Private Sub ShowMessage(ByVal message As String, ByVal number As Integer)
+    End Sub`
+
+`Private Sub ShowMessage(ByVal message As String, ByVal number As Integer)
         Const TX As Integer = 310, TY As Integer = 493, TW As Integer = 200, TH As Integer = 25, STEPS As Integer = 5, BG_X As Integer = 279, BG_Y As Integer = 453
 
 		Dim fullW As Integer
@@ -47,8 +45,8 @@
 
         SwinGame.RefreshScreen()
         SwinGame.ProcessEvents()
-    End Sub
-`
+    End Sub`
+
 ` Private Sub EndLoadingScreen(ByVal width As Integer, ByVal height As Integer)
         SwinGame.ProcessEvents()
         SwinGame.Delay(500)
@@ -62,10 +60,11 @@
         Audio.FreeSoundEffect(_StartSound)
         SwinGame.ChangeScreenSize(width, height)
     End Sub`
+
 `Private Sub NewFont(ByVal fontName As String, ByVal filename As String, ByVal size As Integer)
         _Fonts.Add(fontName, SwinGame.LoadFont(SwinGame.PathToResource(filename, ResourceKind.FontResource), size))
-    End Sub
-`
+    End Sub`
+
 ` Private Sub NewImage(ByVal imageName As String, ByVal filename As String)
         _Images.Add(imageName, SwinGame.LoadBitmap(SwinGame.PathToResource(filename, ResourceKind.BitmapResource)))
     End Sub
@@ -84,8 +83,8 @@
 
     Private Sub NewMusic(ByVal musicName As String, ByVal filename As String)
         _Music.Add(musicName, Audio.LoadMusic(SwinGame.PathToResource(filename, ResourceKind.SoundResource)))
-    End Sub
-`
+    End Sub`
+
 `Private Sub FreeFonts()
         Dim obj As Font
         For Each obj In _Fonts.Values
@@ -121,5 +120,4 @@
         FreeSounds()
 		SwinGame.ProcessEvents()
     End Sub
-End Module
-`
+End Module`
