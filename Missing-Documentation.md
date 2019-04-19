@@ -121,3 +121,61 @@
 		SwinGame.ProcessEvents()
     End Sub
 End Module`
+## UtilityFunction
+`    Public Sub AddExplosion(ByVal row As Integer, ByVal col As Integer)
+        AddAnimation(row, col, "Splash")
+    End Sub
+
+    Public Sub AddSplash(ByVal row As Integer, ByVal col As Integer)
+        AddAnimation(row, col, "Splash")
+    End Sub`
+
+`Private _Animations As New List(Of Sprite)()
+
+    Private Sub AddAnimation(ByVal row As Integer, ByVal col As Integer, ByVal image As String)
+        Dim s As Sprite
+        Dim imgObj as Bitmap
+
+        imgObj = GameImage(image)
+        imgObj.SetCellDetails(40, 40, 3, 3, 7)
+
+        Dim animation as AnimationScript
+        animation = SwinGame.LoadAnimationScript("splash.txt")
+
+        s = SwinGame.CreateSprite(imgObj, animation)
+        s.X = FIELD_LEFT + col * (CELL_WIDTH + CELL_GAP)
+        s.Y = FIELD_TOP + row * (CELL_HEIGHT + CELL_GAP)
+
+        s.StartAnimation("splash")
+        _Animations.Add(s)
+    End Sub`
+
+`Public Sub UpdateAnimations()
+        Dim ended As New List(Of Sprite)()
+        For Each s As Sprite In _Animations
+            SwinGame.UpdateSprite(s)
+            If s.animationHasEnded Then
+                ended.Add(s)
+            End If
+        Next
+
+        For Each s As Sprite In ended
+            _Animations.Remove(s)
+            SwinGame.FreeSprite(s)
+        Next
+    End Sub`
+
+`Public Sub DrawAnimations()
+        For Each s As Sprite In _Animations
+            SwinGame.DrawSprite(s)
+        Next
+    End Sub
+
+    Public Sub DrawAnimationSequence()
+        Dim i as Integer
+For i  = 1 To ANIMATION_CELLS * FRAMES_PER_CELL
+            UpdateAnimations()
+            DrawScreen()
+        Next
+    End Sub
+End Module`
