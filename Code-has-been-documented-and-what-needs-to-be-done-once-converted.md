@@ -5,12 +5,12 @@ In the wake of changing over the code from VB to C#, the principal thing that mu
 http://converter.telerik.com/ 
 
 # Things to do after code conversion
-Fix the error existed
-Adding class name before certain methods
-Fix the switch case (removing object keyword)
-Add in any missing documentation
-Fix method such as missing x and y (SeaGrid)
-Download the required files from swingame
-Validate functionalities remain the same
-Fix code which is unreachable
-Repositioned some xml documentation
+* Fix the error existed
+* Adding class name before certain methods
+* Fix the switch case (removing object keyword)
+* Add in any missing documentation
+* Fix method such as missing x and y (SeaGrid)
+* Download the required files from swingame
+* Validate functionalities remain the same
+* Fix code which is unreachable
+* Repositioned some xml documentation
