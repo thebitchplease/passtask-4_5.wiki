@@ -1,18 +1,18 @@
 # C# Coding Standards and Naming Conventions
 
 
-| Object Name               | Notation   | Length | Plural | Prefix | Suffix | Abbreviation | Char Mask          | Underscores |
-|:--------------------------|:-----------|-------:|:-------|:-------|:-------|:-------------|:-------------------|:------------|
-| Class name                | PascalCase |    128 | No     | No     | Yes    | No           | [A-z][0-9]         | No          |
-| Constructor name          | PascalCase |    128 | No     | No     | Yes    | No           | [A-z][0-9]         | No          |
-| Method name               | PascalCase |    128 | Yes    | No     | No     | No           | [A-z][0-9]         | No          |
-| Method arguments          | camelCase  |    128 | Yes    | No     | No     | Yes          | [A-z][0-9]         | No          |
-| Local variables           | camelCase  |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         | No          |
-| Constants name            | PascalCase |     50 | No     | No     | No     | No           | [A-z][0-9]         | No          |
-| Field name                | camelCase  |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         | Yes         |
-| Properties name           | PascalCase |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         | No          |
-| Delegate name             | PascalCase |    128 | No     | No     | Yes    | Yes          | [A-z]              | No          |
-| Enum type name            | PascalCase |    128 | Yes    | No     | No     | No           | [A-z]              | No          |
+| Object Name               | Notation   | Length | Plural | Prefix | Suffix | Abbreviation | Char Mask          | 
+|:--------------------------|:-----------|-------:|:-------|:-------|:-------|:-------------|:-------------------|
+| Class name                | PascalCase |    128 | No     | No     | Yes    | No           | [A-z][0-9]         |
+| Constructor name          | PascalCase |    128 | No     | No     | Yes    | No           | [A-z][0-9]         |
+| Method name               | PascalCase |    128 | Yes    | No     | No     | No           | [A-z][0-9]         |
+| Method arguments          | camelCase  |    128 | Yes    | No     | No     | Yes          | [A-z][0-9]         |
+| Local variables           | camelCase  |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         |
+| Constants name            | PascalCase |     50 | No     | No     | No     | No           | [A-z][0-9]         |
+| Field name                | camelCase  |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         |
+| Properties name           | PascalCase |     50 | Yes    | No     | No     | Yes          | [A-z][0-9]         |
+| Delegate name             | PascalCase |    128 | No     | No     | Yes    | Yes          | [A-z]              |
+| Enum type name            | PascalCase |    128 | Yes    | No     | No     | No           | [A-z]              |
 
 #### 1. Do use PascalCasing for class names and method names:
 
