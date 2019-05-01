@@ -1,6 +1,6 @@
 ## Changes that occurred after converting VB to C#
 ### No notification if AI has hit or missed player's ship. This needs to be fixed.
-Some xml documentation need to be repositioned.
+### Some xml documentation need to be repositioned.
 
 ## Checklist for validation
 1. Ships must be deployable
