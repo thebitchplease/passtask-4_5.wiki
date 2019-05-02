@@ -27,3 +27,8 @@ The score will be based on the accuracy of your guess, i.e. the number of accura
 The screens present on Battleship include four grids, two for each player. The grids are in a square shape with 10×10 small squares in the grid. These 10x10 individual squares in the grid are identified by letter and number. On one grid the player arranges ships and records the shots by the opponent. On the other grid the player records his/her own shots.
 
 
+## Product Backlog:
+* Fix highscore text file
+* Add timer
+* Add pause
+
